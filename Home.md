@@ -16,7 +16,7 @@
 ----------
 
 ### Example: Disable CFA for all users in a group
-![Screenshot](img/cfa-allingroup.gif)
+![Screenshot](https://luke.beer/img/cfa-allingroup.gif)
 
 
 ```
